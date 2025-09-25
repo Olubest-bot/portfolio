@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/09fdebb8ba.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                     <li><a href="#">About</a></li>
+                      <li><a href="#">Services</a></li>
+                       <li><a href="#">Portfolio</a></li>
+                        <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <hr>
+<div id="header-text">
+    <div class="image_box">
+        <img src="./image/MINE.png" alt="">
+    </div>
+    <p>UI/UX Designer </p>
+    <h1>Hi, i'm <span class="joy">Oluchi Joy</span><br>A Web <span class="joy">Developer</span></h1>
+</div>
+
+<!-- <!....................about.....................> -->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="./image/IMG_20250917_121557~2.jpg" alt="">
+            </div>
+        
+
+            <div class="about-col-2">
+                <h1 class="sub_title">About Me</h1>
+                <p>Hi, I'm<span> Ndeh Joy Oluchi,</span>
+         a dedicated and enthusiastic web development learner with a passion for creating innovative and user-friendly digital experiences. I'm currently expanding my skill set in web development, focusing on HTML, CSS, and other essential technologies. My goal is to leverage my growing expertise to build impactful websites and contribute meaningfully to the tech community.
+
+
+                </p>
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                    <p class="tab-links" onclick="opentab('education')">Education</p>
+                    
+
+
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+<ul>
+    <li><span> Web Development:</span><br> Proficient in HTML and CSS,<br> with a strong foundation in building responsive<br> and accessible web pages</li>
+
+</ul>
+                </div>
+                     <div class="tab-contents" id="experience">
+<ul>
+    <li> Web Development training at Intergrated Oasis</li>
+    <li><span>Web Development Projects:</span><br>
+         Completed several personal projects,<br>
+          including a personal portfolio website,<br>
+           to apply and refine my web development skills.
+</li>
+</ul>
+                </div>
+                <div class="tab-contents" id="education">
+<ul>
+    <li><span>Current Studies:</span><br> Pursuing a degree in Computer Science</li>
+    <p>Let's Connect<br>
+I'm excited to connect with like-minded professionals<br> and explore opportunities to collaborate on projects<br> or learn from others.<br>Feel free to reach out to me through my contact page.
+</p>
+</ul>
+            </div>
+                </div>
+               
+        </div>
+    </div>
+</div>
+        </div>
+    </div>
+
+    <!-- <!...............................services......................./> -->
+
+    <div id="services">
+        <div class="container">
+            <h1 class="sub_title">My Servives</h1>
+            <div class="services-list">
+<div>
+    <i class="fa-solid fa-code"></i>
+    
+    <h2>Web Development</h2>
+    <p>Building websites using HTML, CSS, and other web development technologies.
+</p>
+<a href="#">Learn more</a>
+</div>
+<div>
+   
+    <i class="fa-brands fa-intercom"></i>
+    <h2> Custom Website Design</h2>
+    <p>Creating a visually appealing and user-friendly websites tailored to clients' needs.
+</p>
+<a href="#">Learn more</a>
+</div>
+<div>
+     <i class="fa-solid fa-crop-simple"></i>
+    <h2>UX/UI Design</h2>
+    <p>Crafting intuitive and visually stunning digital experiences that put users first. With a focus on user-centered design, I create seamless and engaging interfaces that drive results.
+</p>
+<a href="#">Learn more</a>
+</div>
+            </div>
+
+        </div>
+
+    </div>
+    <!-- <!.................portfolio.................> -->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub_title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="./image/mine2.png" alt="">
+                </div>
+                 <div class="work">
+                    <img src="./image/IOT IMAGE2.png" alt="">
+                </div>
+                 <div class="work">
+                    <img src="./image/IOT IMAGE.png" alt="">
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- <!................contact..............> -->
+<div id="contact">
+
+    <div class="container">
+        <div class="row"> 
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p ><i class="fa-regular fa-paper-plane"></i>oluchindeh306@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i>09013792211</p>
+                <div class="social-icons">
+                    <a href=""><i class="fa-brands fa-facebook"></i></a>
+                    <a href=""><i class="fa-brands fa-whatsapp" style="color: #63E6BE;"></i></a>
+                    <a href=""><i class="fa-brands fa-instagram" style="color: #ff0080;"></i></a>
+                
+                </div>
+                <a href="" class="btn">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form>
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="Message" row="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn">Submit</button>
+                </form>
+            </div>
+        </div>
+
+    </div>
+    <div class="copyright">
+<p>copyright  made with <i class="fa-solid fa-heart"></i> by Olubest</p>
+    </div>
+
+</div>
+
+
+    <script>
+        var tablinks = document.getElementByClassName("tab-links");
+          var tabcontents = document.getElementByClassName("tab-contents");
+
+          function opentab(tabname){
+            for(tablink of tab-links){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tab-contents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+          }
+    </script>
+</body>
+</html>
