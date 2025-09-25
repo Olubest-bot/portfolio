@@ -178,7 +178,7 @@ I'm excited to connect with like-minded professionals<br> and explore opportunit
         var tablinks = document.getElementByClassName("tab-links");
           var tabcontents = document.getElementByClassName("tab-contents");
 
-          function opentab(tabname){
+          function opentab(){
             for(tablink of tab-links){
                 tablink.classList.remove("active-link");
             }
@@ -188,6 +188,7 @@ I'm excited to connect with like-minded professionals<br> and explore opportunit
             event.currentTarget.classList.add("active-link");
             document.getElementById(tabname).classList.add("active-tab");
           }
+          opentab()
     </script>
 </body>
 </html>
